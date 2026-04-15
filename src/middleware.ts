@@ -1,6 +1,10 @@
 import { NextResponse } from "next/server";
 import type { NextRequest } from "next/server";
 import { getToken } from "next-auth/jwt";
+import createMiddleware from "next-intl/middleware";
+import { routing } from "./i18n/routing";
+
+const intlMiddleware = createMiddleware(routing);
 
 export async function middleware(request: NextRequest) {
   const isSecure = request.nextUrl.protocol === "https:";
@@ -19,19 +23,23 @@ export async function middleware(request: NextRequest) {
     // Malformed or forged JWT — treat as unauthenticated
   }
 
-  if (!token) {
-    const loginUrl = new URL("/login", request.url);
+  const isProtectedRoute = /^\/((en|de)\/)?(dashboard|groups|settings)(\/|$)/.test(request.nextUrl.pathname);
+
+  if (isProtectedRoute && !token) {
+    const loginUrl = new URL(
+      `/login`,
+      request.url
+    );
     loginUrl.searchParams.set("callbackUrl", request.nextUrl.pathname);
     return NextResponse.redirect(loginUrl);
   }
 
-  return NextResponse.next();
+  // Allow next-intl to handle localized routing
+  return intlMiddleware(request);
 }
 
 export const config = {
   matcher: [
-    "/dashboard/:path*",
-    "/groups/:path*",
-    "/settings/:path*",
+    "/((?!api|_next|_vercel|.*\\..*).*)",
   ],
 };

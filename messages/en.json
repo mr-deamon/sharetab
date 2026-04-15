@@ -1,0 +1,87 @@
+{
+  "Index": {
+    "title": "ShareTab"
+  },
+  "Auth": {
+    "login": "Login",
+    "email": "Email Address",
+    "password": "Password",
+    "continue": "Continue",
+    "magic_link": "Send Magic Link"
+  },
+  "Dashboard": {
+    "title": "Dashboard",
+    "new_group": "New Group",
+    "you_are_owed": "You are owed",
+    "you_owe": "You owe",
+    "people_who_owe_you": "People who owe you",
+    "people_you_owe": "People you owe",
+    "all_settled_up": "All settled up",
+    "your_groups": "Your Groups",
+    "no_groups_yet": "No groups yet. Create one to get started!",
+    "create_group": "Create Group",
+    "settled_up": "Settled up",
+    "show_all_groups": "Show all {count} groups",
+    "archived_groups": "{count, plural, =1 {1 archived group} other {# archived groups}}"
+  },
+  "Groups": {
+    "new": {
+      "title": "Create a new group",
+      "details": "Group details",
+      "name_label": "Group name",
+      "name_placeholder": "e.g., Apartment, Trip to Japan",
+      "desc_label": "Description (optional)",
+      "desc_placeholder": "What is this group for?",
+      "icon_label": "Icon",
+      "currency_label": "Currency",
+      "submit_active": "Create Group",
+      "submit_pending": "Creating..."
+    }
+  },
+  "Sidebar": {
+    "nav": {
+      "dashboard": "Dashboard",
+      "groups": "Groups",
+      "split": "Quick Split",
+      "admin": "Admin"
+    },
+    "sponsor": {
+      "title": "Support ShareTab",
+      "desc": "ShareTab is free and open source. If it saves you time, consider sponsoring development.",
+      "btn": "Sponsor on GitHub"
+    },
+    "user": {
+      "default_name": "User",
+      "settings": "Settings",
+      "sign_out": "Sign out"
+    }
+  },
+  "VerifyRequest": {
+    "title": "Check your email",
+    "desc": "A sign-in link has been sent to your email address.",
+    "p1": "Click the link in the email to sign in. The link will expire in 24 hours.",
+    "p2": "If you don't see the email, check your spam folder.",
+    "back": "Back to sign in"
+  },
+  "Login": {
+    "welcome": "Welcome back",
+    "desc": "Sign in to your ShareTab account",
+    "email": "Email",
+    "password": "Password",
+    "forgot": "Forgot password?",
+    "signing_in": "Signing in...",
+    "sign_in": "Sign in",
+    "or": "or",
+    "magic_link_btn": "Sign in with email link",
+    "magic_link_desc": "We'll send you a magic link to sign in without a password. You can change your password from Settings once signed in.",
+    "sending": "Sending...",
+    "send_magic": "Send magic link",
+    "sign_pwd_btn": "Sign in with password",
+    "no_account": "Don't have an account?",
+    "create": "Create one",
+    "just_split": "Just need to split a bill?",
+    "split_guest": "Split without an account",
+    "err_invalid": "Invalid email or password",
+    "err_magic": "Could not send magic link. Is email configured?"
+  }
+}

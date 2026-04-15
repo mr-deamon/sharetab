@@ -1,0 +1,16 @@
+{
+  "Groups": {
+    "new": {
+      "title": "Neue Gruppe erstellen",
+      "details": "Gruppendetails",
+      "name_label": "Gruppenname",
+      "name_placeholder": "z.B. Wohnung, Japan-Reise",
+      "desc_label": "Beschreibung (optional)",
+      "desc_placeholder": "Wofür ist diese Gruppe?",
+      "icon_label": "Symbol",
+      "currency_label": "Währung",
+      "submit_active": "Gruppe erstellen",
+      "submit_pending": "Erstellen..."
+    }
+  }
+}

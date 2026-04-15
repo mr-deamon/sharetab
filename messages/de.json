@@ -1,0 +1,87 @@
+{
+  "Index": {
+    "title": "ShareTab"
+  },
+  "Auth": {
+    "login": "Anmelden",
+    "email": "E-Mail-Adresse",
+    "password": "Passwort",
+    "continue": "Weiter",
+    "magic_link": "Magic Link senden"
+  },
+  "Dashboard": {
+    "title": "Dashboard",
+    "new_group": "Neue Gruppe",
+    "you_are_owed": "Dir wird geschuldet",
+    "you_owe": "Du schuldest",
+    "people_who_owe_you": "Personen, die dir Geld schulden",
+    "people_you_owe": "Personen, denen du Geld schuldest",
+    "all_settled_up": "Alles ausgeglichen",
+    "your_groups": "Deine Gruppen",
+    "no_groups_yet": "Noch keine Gruppen. Erstelle eine, um loszulegen!",
+    "create_group": "Gruppe erstellen",
+    "settled_up": "Ausgeglichen",
+    "show_all_groups": "Alle {count} Gruppen anzeigen",
+    "archived_groups": "{count, plural, =1 {1 archivierte Gruppe} other {# archivierte Gruppen}}"
+  },
+  "Groups": {
+    "new": {
+      "title": "Neue Gruppe erstellen",
+      "details": "Gruppendetails",
+      "name_label": "Gruppenname",
+      "name_placeholder": "z.B. Wohnung, Japan-Reise",
+      "desc_label": "Beschreibung (optional)",
+      "desc_placeholder": "Wofür ist diese Gruppe?",
+      "icon_label": "Symbol",
+      "currency_label": "Währung",
+      "submit_active": "Gruppe erstellen",
+      "submit_pending": "Erstellen..."
+    }
+  },
+  "Sidebar": {
+    "nav": {
+      "dashboard": "Dashboard",
+      "groups": "Gruppen",
+      "split": "Schnellteiler",
+      "admin": "Admin"
+    },
+    "sponsor": {
+      "title": "ShareTab unterstützen",
+      "desc": "ShareTab ist kostenlos und Open Source. Wenn es dir Zeit spart, überlege dir, die Entwicklung zu sponsern.",
+      "btn": "Auf GitHub sponsern"
+    },
+    "user": {
+      "default_name": "Benutzer",
+      "settings": "Einstellungen",
+      "sign_out": "Abmelden"
+    }
+  },
+  "VerifyRequest": {
+    "title": "Überprüfen Sie Ihre E-Mail",
+    "desc": "Ein Anmeldelink wurde an Ihre E-Mail-Adresse gesendet.",
+    "p1": "Klicken Sie auf den Link in der E-Mail, um sich anzumelden. Der Link läuft in 24 Stunden ab.",
+    "p2": "Wenn Sie die E-Mail nicht sehen, überprüfen Sie Ihren Spam-Ordner.",
+    "back": "Zurück zur Anmeldung"
+  },
+  "Login": {
+    "welcome": "Willkommen zurück",
+    "desc": "Melden Sie sich bei Ihrem ShareTab-Konto an",
+    "email": "E-Mail",
+    "password": "Passwort",
+    "forgot": "Passwort vergessen?",
+    "signing_in": "Anmelden...",
+    "sign_in": "Anmelden",
+    "or": "oder",
+    "magic_link_btn": "Mit E-Mail-Link anmelden",
+    "magic_link_desc": "Wir senden Ihnen einen Magic Link, um sich ohne Passwort anzumelden. Sie können Ihr Passwort später in den Einstellungen ändern.",
+    "sending": "Senden...",
+    "send_magic": "Magic Link senden",
+    "sign_pwd_btn": "Mit Passwort anmelden",
+    "no_account": "Haben Sie kein Konto?",
+    "create": "Konto erstellen",
+    "just_split": "Müssen Sie nur eine Rechnung teilen?",
+    "split_guest": "Ohne Konto teilen",
+    "err_invalid": "Ungültige E-Mail oder Passwort",
+    "err_magic": "Magic Link konnte nicht gesendet werden. Ist E-Mail konfiguriert?"
+  }
+}
